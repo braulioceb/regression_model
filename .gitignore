@@ -1,0 +1,110 @@
+# =========================
+# ARCHIVO .gitignore PARA CIENCIA DE DATOS
+# =========================
+
+# --- Carpetas comunes ---
+__pycache__/
+.ipynb_checkpoints/
+.env/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# --- Archivos de configuración local ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# --- Archivos de entorno ---
+.env
+.env.local
+.env.*.local
+
+# --- Archivos de datos (NO subir datos pesados o privados) ---
+data/raw/
+data/interim/
+data/processed/
+data/external/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.json
+*.parquet
+*.zip
+*.gz
+*.tar
+*.h5
+*.pkl
+*.pickle
+*.feather
+
+# --- Modelos y resultados ---
+models/
+*.joblib
+*.sav
+*.h5
+*.pt
+*.pth
+*.model
+
+# --- Notebooks temporales ---
+notebooks/.ipynb_checkpoints/
+*checkpoint.ipynb
+*.nbconvert.ipynb
+
+# --- Archivos de logs ---
+logs/
+*.log
+*.out
+*.err
+
+# --- Cache de librerías ---
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+
+# --- Archivos de salida ---
+outputs/
+reports/
+figures/
+plots/
+results/
+
+# --- Configuración de Jupyter y VS Code ---
+.ipynb_checkpoints/
+.vscode/
+.history/
+.pytest_cache/
+.mypy_cache/
+.spyderproject
+.spyproject
+.idea/
+
+# --- Librerías descargadas ---
+*.tar.gz
+*.whl
+
+# --- Archivos de ejecución ---
+*.exe
+*.bat
+*.sh
+
+# --- Dependencias locales ---
+*.lock
+poetry.lock
+Pipfile.lock
+
+# --- Archivos temporales del sistema ---
+*.tmp
+*.bak
+*.orig
+*.old
